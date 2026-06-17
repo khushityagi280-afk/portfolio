@@ -1,0 +1,132 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f5ff;
+    color: #333;
+}
+
+header{
+    text-align: center;
+    padding: 50px;
+    background: linear-gradient(135deg,#7f5af0,#b388ff);
+    color:white
+}
+
+#my-name{
+    font-size: 45px;
+}
+
+nav{
+    margin-top: 20px;
+}
+
+nav a{
+    text-decoration: none;
+    color:white;
+    margin: 10px;
+    padding: 0px 8px;
+    border-radius: 25px;
+    transition:0,3s;
+}
+
+nav a:hover{
+    background: white;
+    color: #7f5af0;
+}
+
+section{
+    width:80%;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0,1);
+    transition: 0,3s;
+}
+
+section:hover{
+    transform: translate Y(-5px);
+}
+
+#about{
+    text-align: center;
+}
+
+#about img{
+    width: 300px;
+    height: 500px;
+    border-radius: 10%;
+    margin: 15px;
+}
+
+.skill-list{
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}   
+
+.skill-list li{
+    display: inline-block;
+    background: #e8ddff;
+    padding: 12px 20px;
+    margin:10px;
+    border-radius: 30px;
+    transition: 0,3s;
+}
+
+.skill-list li:hover{
+    background: #7f5af0;
+    color:white;
+}
+
+table{
+    width:100%;
+    border-collapse: collapse;
+}
+
+th{
+    background: #7f5af0;
+    color: white;
+}
+
+th,td{
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+tr:hover{
+    background: #f3edff;
+}
+
+form{
+    text-align: center;
+}
+
+input,textarea{
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    border-radius: 10px;
+
+}
+
+input[type="submit"]{
+    background: #7f5af0;
+    color:white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover{
+    background: #6540d6;
+}
+
+footer{
+    text-align: center;
+    background: #7f5af0;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+
